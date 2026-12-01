@@ -1,0 +1,15 @@
+#list methods
+marks = [78, 91, 65, 88, 72, 95, 61]
+marks.append(80)
+print("After append:",marks)
+marks.insert(1,85)
+print("After insert:",marks)
+marks.remove(65)
+print("After remove:",marks)
+removed= marks.pop()
+print("Popped value:",removed)
+print("After pop:",marks)
+marks.sort()
+print("After sort:",marks)
+marks.reverse()
+print("After reverse:",marks)
